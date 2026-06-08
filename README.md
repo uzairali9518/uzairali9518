@@ -36,7 +36,7 @@
 - 📧 Email: u617845@gmail.com
 - 💼 LinkedIn: www.linkedin.com/in/uzair-ali-538163358
 - 💻 GitHub: github.com/uzairali9518
-- 🌐 Portfolio: 
+- 🌐 Portfolio: https://uzairali9518.github.io/portfolio_/
 
 ---
 ⭐ Always learning, building, and exploring new technologies to create impactful solutions.
